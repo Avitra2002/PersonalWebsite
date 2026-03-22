@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoffeeWAutomation — Avitra Phon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .project-image-block {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--color-neutral-20);
+    }
+    .project-image-block img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .project-image-caption {
+      font-size: var(--text-xs);
+      color: var(--color-neutral-60);
+      text-align: center;
+      margin-top: var(--space-xs);
+      letter-spacing: 0.04em;
+    }
+    .screenshot-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-m);
+      margin-top: var(--space-l);
+    }
+    @media (max-width: 640px) {
+      .screenshot-grid { grid-template-columns: 1fr; }
+    }
+    .screenshot-block {
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--color-neutral-10);
+    }
+    .screenshot-block img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .project-nav-link {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      text-decoration: none;
+      color: inherit;
+      transition: opacity var(--transition-fast);
+    }
+    .project-nav-link:hover { opacity: 0.7; }
+    .project-nav-link__dir {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-neutral-50);
+    }
+    .project-nav-link--next { text-align: right; }
+    .project-nav-link__title {
+      font-size: var(--text-s);
+      font-weight: 600;
+      color: var(--color-neutral-70);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">AP.</a>
+      <ul class="nav__links">
+        <li><a href="index.html"  class="nav__link" data-num="01">Home</a></li>
+        <li><a href="about.html" class="nav__link" data-num="02">About Me</a></li>
+        <li><a href="works.html" class="nav__link" data-num="03">Works</a></li>
+        <li><a href="index.html#contact" class="nav__link" data-num="04">Contact</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn btn--filled nav__cta">Let's Talk</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__mobile-menu" id="mobile-menu">
+    <ul class="nav__mobile-links">
+      <li><a href="index.html"  class="nav__mobile-link"><span class="num">01</span>Home</a></li>
+      <li><a href="about.html" class="nav__mobile-link"><span class="num">02</span>About Me</a></li>
+      <li><a href="works.html" class="nav__mobile-link"><span class="num">03</span>Works</a></li>
+      <li><a href="index.html#contact" class="nav__mobile-link"><span class="num">04</span>Contact</a></li>
+    </ul>
+    <div class="nav__mobile-social">
+      <a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section class="project-hero section--dark">
+    <div class="container">
+      <a href="works.html" class="back-link">Back to Works</a>
+      <div class="project-badges">
+        <span class="project-badge">AI · ML</span>
+        <span class="project-badge">Agentic Systems</span>
+        <span class="project-badge">TikTok TechJam 2025</span>
+      </div>
+      <h1 class="project-title fade-in">CoffeeWAutomation</h1>
+      <p class="project-tagline fade-in">An AI copilot for mobile GUI testing — uses a vision-language model to understand app screens, generate test steps from plain language, and autonomously recover when UI changes break the expected flow.</p>
+      <div class="project-stack-tags fade-in">
+        <span class="project-stack-tag">Python</span>
+        <span class="project-stack-tag">Qwen2.5-VL</span>
+        <span class="project-stack-tag">LangGraph</span>
+        <span class="project-stack-tag">Appium</span>
+        <span class="project-stack-tag">YOLO</span>
+        <span class="project-stack-tag">ChromaDB</span>
+        <span class="project-stack-tag">RAG</span>
+        <span class="project-stack-tag">Streamlit</span>
+      </div>
+      <div class="project-links fade-in">
+        <a href="https://github.com/ilenhanako/CoffeeWAutomation_TikTokTechJam2025" class="btn btn--outline" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <div class="project-overview-grid">
+        <div>
+          <p class="label" style="margin-bottom: var(--space-s);">Context</p>
+          <h2 class="text-xl" style="margin-bottom: var(--space-m);">GUI test scripts are fragile. A single UI change can break hundreds of them.</h2>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            At TikTok TechJam 2025, our team built CoffeeWAutomation to tackle a real pain point in mobile QA: test code tied to hardcoded UI selectors breaks constantly as apps evolve. The project replaces brittle selector-based scripts with an agent that visually perceives the UI, interprets it with a vision-language model, and executes test actions through Appium — more like how a human tester actually operates.
+          </p>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            The agent also catches unexpected UI states in real time and suggests alternative paths rather than failing silently.
+          </p>
+          <p class="role-tag">My Role: AI Engineer</p>
+          <p style="color: var(--color-neutral-50); font-size: var(--text-r); line-height: 1.7;">
+            I worked on the AI layer — vision model integration, LangGraph agent orchestration, Appium tool-calling for any Mobile app (React, Flutter, Lynx etc.).
+          </p>
+        </div>
+        <div style="border-radius: 12px; overflow: hidden;">
+          <img src="coffee/context.png" alt="Live knowledge graph showing relationships between UI states and components" style="width: 100%; height: auto; display: block;">
+          <p class="project-image-caption" style="padding: 0 0 0.5rem;">Live knowledge graph mapping relationships between UI states and components</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mid">
+    <div class="container">
+      <p class="label fade-in">What we Built</p>
+      <div class="contributions-list">
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Vision-language perception with Qwen2.5-VL</strong> — instead of using hardcoded element selectors, the agent takes a screenshot of the current app screen and passes it to Qwen2.5-VL. The model identifies UI elements, understands their purpose, and determines what interaction to take next. YOLO is used for structured element detection within the visual pipeline. This XML-first with vision fallback approach means the agent can still operate when the DOM structure changes.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>LangGraph agent loop</strong> — the agent runs as a state machine: perceive (screenshot and analyse) → reason (what action is needed?) → execute (dispatch to Appium) → evaluate (did it work?) → recover (if not, find an alternative path). LangGraph manages the control flow and handles retries without requiring manual exception handling at each step.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Appium tool-calling</strong> — LangGraph nodes dispatch concrete actions (tap, swipe, type text, scroll) to Appium, which drives the actual device or emulator. The agent decides what to do based on what it sees; Appium executes it. This separation keeps the reasoning layer clean and swappable.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Knowledge Graph and RAG with ChromaDB</strong> — a vector store of test scenarios and UI interaction patterns backed by ChromaDB. The agent queries this during test planning to retrieve relevant context — what steps are typically involved for a given feature, what edge cases to check. This grounds the agent's reasoning in existing test knowledge rather than generating steps blindly.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>AI evaluator for UI disruption recovery</strong> — when the agent detects an unexpected UI state (an element missing, a dialog appearing mid-flow), it does not fail. The evaluator module analyses the disruption, queries the knowledge base, and proposes an alternative path to complete the test objective. This was tested on a real TikTok app scenario where profile editing was interrupted.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <p class="label fade-in">Architecture</p>
+      <h2 class="text-xl" style="margin-bottom: var(--space-m);">Perceive, execute, evaluate, recover.</h2>
+      <p style="color: var(--color-neutral-70); font-size: var(--text-r); line-height: 1.7; max-width: 720px; margin-bottom: var(--space-l);">
+        The system connects a Knowledge Graph and RAG layer (ChromaDB) to a Qwen2.5-VL vision model, Appium device control, and YOLO element detection — all orchestrated through LangGraph. A Streamlit interface lets testers describe test scenarios in plain language and browse the scenario library.
+      </p>
+      <div class="project-image-block" style="background: #0d1117; padding: 1.5rem;">
+        <img src="coffee/architecture.png" alt="CoffeeWAutomation system architecture diagram">
+      </div>
+      <p class="project-image-caption">System architecture — Knowledge Graph + RAG, vision model, Appium, LangGraph orchestration</p>
+    </div>
+  </section>
+
+  <section class="section section--mid">
+    <div class="container">
+      <p class="label fade-in">The Interface</p>
+      <h2 class="text-xl" style="margin-bottom: var(--space-m);">Natural language in, automated test steps out.</h2>
+      <p style="color: var(--color-neutral-70); font-size: var(--text-r); line-height: 1.7; max-width: 720px; margin-bottom: 0;">
+        Testers describe what they want to test in plain language. The system generates a step-by-step test plan, stores it in a searchable scenario library, and executes it on the device via Appium.
+      </p>
+      <div class="screenshot-grid">
+        <div>
+          <div class="screenshot-block">
+            <img src="coffee/Test generation 1.png" alt="Test step generation from natural language input">
+          </div>
+          <p class="project-image-caption">Natural language test generation — "Like a video" produces a full step-by-step plan</p>
+        </div>
+        <div>
+          <div class="screenshot-block">
+            <img src="coffee/Test scenario library.png" alt="Business scenario library with 30 test scenarios">
+          </div>
+          <p class="project-image-caption">Scenario library — 30 test cases filterable by feature, type, and tag</p>
+        </div>
+      </div>
+      <div style="margin-top: var(--space-l);">
+        <div class="screenshot-block">
+          <img src="coffee/Ai evalutor.png" alt="AI evaluator suggesting alternative path during UI disruption">
+        </div>
+        <p class="project-image-caption">AI evaluator in action — detecting UI disruption mid-test and suggesting an alternative path</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <p class="label fade-in">Results</p>
+      <div class="metric-cards">
+        <div class="metric-card fade-in"><p class="metric-card__number">Zero</p><p class="metric-card__label">Hardcoded UI selectors needed</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">4-stage</p><p class="metric-card__label">Perceive, execute, evaluate, recover loop</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">30+</p><p class="metric-card__label">Test scenarios in the library</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">RAG</p><p class="metric-card__label">Knowledge-grounded test reasoning</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--dark"><div class="container"><div class="project-nav-bar"><a href="project-vocus.html" class="project-nav-link"><span class="project-nav-link__dir">← Previous</span><span class="project-nav-link__title">VOCUS Voice of Customer Analysis</span></a><a href="project-fashion.html" class="project-nav-link project-nav-link--next"><span class="project-nav-link__dir">Next Project →</span><span class="project-nav-link__title">AI Fashion Companion App</span></a></div></div></section>
+
+  <footer class="footer"><div class="container"><div class="footer__grid"><div class="footer__brand"><a href="index.html" class="footer__logo">AP.</a><p class="footer__tagline">Building at the intersection<br>of AI and software.</p></div><div class="footer__nav-col"><p class="footer__col-title">Navigation</p><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="works.html">Works</a></li><li><a href="index.html#contact">Contact</a></li></ul></div><div class="footer__social-col"><p class="footer__col-title">Elsewhere</p><ul class="footer__links"><li><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div><div class="footer__contact-col"><p class="footer__col-title">Contact</p><div class="footer__contact-links"><a href="mailto:avitra_phon@mymail.sutd.edu.sg">avitra_phon@mymail.sutd.edu.sg</a></div></div></div><div class="footer__bottom"><p class="footer__copy">© 2026 Avitra Phon. All rights reserved.</p><div class="footer__social"><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></div></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

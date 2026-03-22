@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Safety App — Avitra Phon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">AP.</a>
+      <ul class="nav__links">
+        <li><a href="index.html"  class="nav__link" data-num="01">Home</a></li>
+        <li><a href="about.html" class="nav__link" data-num="02">About Me</a></li>
+        <li><a href="works.html" class="nav__link" data-num="03">Works</a></li>
+        <li><a href="index.html#contact" class="nav__link" data-num="04">Contact</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn btn--filled nav__cta">Let's Talk</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__mobile-menu" id="mobile-menu">
+    <ul class="nav__mobile-links">
+      <li><a href="index.html"  class="nav__mobile-link"><span class="num">01</span>Home</a></li>
+      <li><a href="about.html" class="nav__mobile-link"><span class="num">02</span>About Me</a></li>
+      <li><a href="works.html" class="nav__mobile-link"><span class="num">03</span>Works</a></li>
+      <li><a href="index.html#contact" class="nav__mobile-link"><span class="num">04</span>Contact</a></li>
+    </ul>
+    <div class="nav__mobile-social">
+      <a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section class="project-hero section--dark">
+    <div class="container">
+      <a href="works.html" class="back-link">Back to Works</a>
+      <div class="project-badges">
+        <span class="project-badge">Full Stack</span>
+        <span class="project-badge">Cloud · Infra</span>
+        <span class="project-badge">IoT</span>
+      </div>
+      <h1 class="project-title fade-in">Personal Safety App</h1>
+      <p class="project-tagline fade-in">An IoT-powered Android app that uses IMU, microphone, and GPS sensor fusion to automatically detect safety incidents and report them to a cloud analysis platform.</p>
+      <div class="project-stack-tags fade-in">
+        <span class="project-stack-tag">Kotlin</span>
+        <span class="project-stack-tag">Android</span>
+        <span class="project-stack-tag">AWS IoT Core</span>
+        <span class="project-stack-tag">IMU Sensors</span>
+        <span class="project-stack-tag">Cloud Infrastructure</span>
+      </div>
+      <div class="project-links fade-in">
+        <a href="https://github.com/Avitra2002" class="btn btn--outline" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <div class="project-overview-grid">
+        <div>
+          <p class="label" style="margin-bottom: var(--space-s);">Problem</p>
+          <h2 class="text-xl" style="margin-bottom: var(--space-m);">Passive personal safety monitoring requires continuous sensor awareness — not just a manual SOS button.</h2>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            Traditional safety apps require the user to actively trigger an alert. This project builds a system that continuously monitors sensor data — motion, sound, and location — to automatically detect anomalies (falls, sudden impacts, distress sounds) and report them to the cloud without user intervention.
+          </p>
+          <p class="role-tag">My Role: Kotlin App Developer + Cloud Infrastructure</p>
+          <p style="color: var(--color-neutral-50); font-size: var(--text-r); line-height: 1.7;">
+            I built the entire Kotlin Android app and the AWS cloud infrastructure for data ingestion, analysis, and alert routing.
+          </p>
+        </div>
+        <div class="project-overview-block" style="background: #1a0d0d; font-size: 5rem;">🛡️</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mid">
+    <div class="container">
+      <p class="label fade-in">What I Built</p>
+      <div class="contributions-list">
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Kotlin Android app with sensor fusion</strong> — integrated IMU (accelerometer/gyroscope), microphone, and GPS sensors into a unified data stream for continuous background monitoring.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>AWS IoT Core integration</strong> — the app streams sensor telemetry to AWS IoT Core using MQTT, enabling real-time cloud ingestion of all sensor events.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Cloud analysis pipeline</strong> — AWS Lambda functions process incoming sensor data to detect anomaly patterns (sudden acceleration spikes, abnormal audio events) and trigger safety alerts.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Safety reporting system</strong> — incident reports are generated with location, timestamp, and sensor snapshot data, and routed to configured contacts or emergency services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <p class="label fade-in">Results &amp; Impact</p>
+      <div class="metric-cards">
+        <div class="metric-card fade-in"><p class="metric-card__number">3</p><p class="metric-card__label">Sensor modalities fused</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">Real-time</p><p class="metric-card__label">Cloud telemetry streaming</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">AWS IoT</p><p class="metric-card__label">MQTT cloud integration</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">Passive</p><p class="metric-card__label">No user action needed</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--dark"><div class="container"><div class="project-nav-bar"><a href="project-hothawker.html" class="project-nav-link"><span class="project-nav-link__dir">← Previous</span><span class="project-nav-link__title">HotHawkerInYourArea</span></a><a href="project-gobble.html" class="project-nav-link project-nav-link--next"><span class="project-nav-link__dir">Next Project →</span><span class="project-nav-link__title">Gobble Food Review App</span></a></div></div></section>
+
+  <footer class="footer"><div class="container"><div class="footer__grid"><div class="footer__brand"><a href="index.html" class="footer__logo">AP.</a><p class="footer__tagline">Building at the intersection<br>of AI and software.</p></div><div class="footer__nav-col"><p class="footer__col-title">Navigation</p><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="works.html">Works</a></li><li><a href="index.html#contact">Contact</a></li></ul></div><div class="footer__social-col"><p class="footer__col-title">Elsewhere</p><ul class="footer__links"><li><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div><div class="footer__contact-col"><p class="footer__col-title">Contact</p><div class="footer__contact-links"><a href="mailto:avitra_phon@mymail.sutd.edu.sg">avitra_phon@mymail.sutd.edu.sg</a></div></div></div><div class="footer__bottom"><p class="footer__copy">© 2026 Avitra Phon. All rights reserved.</p><div class="footer__social"><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></div></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

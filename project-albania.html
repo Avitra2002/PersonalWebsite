@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albania Food Security Prediction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .project-image-block {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--color-neutral-20);
+    }
+    .project-image-block img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .project-image-caption {
+      font-size: var(--text-xs);
+      color: var(--color-neutral-60);
+      text-align: center;
+      margin-top: var(--space-xs);
+      letter-spacing: 0.04em;
+    }
+    .two-col-screens {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-m);
+      margin-top: var(--space-l);
+    }
+    @media (max-width: 640px) {
+      .two-col-screens { grid-template-columns: 1fr; }
+    }
+    .video-block {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #000;
+      margin-top: var(--space-l);
+    }
+    .video-block video {
+      width: 100%;
+      display: block;
+    }
+    .project-nav-link {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      text-decoration: none;
+      color: inherit;
+      transition: opacity var(--transition-fast);
+    }
+    .project-nav-link:hover { opacity: 0.7; }
+    .project-nav-link__dir {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-neutral-50);
+    }
+    .project-nav-link--next { text-align: right; }
+    .project-nav-link__title {
+      font-size: var(--text-s);
+      font-weight: 600;
+      color: var(--color-neutral-70);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">AP.</a>
+      <ul class="nav__links">
+        <li><a href="index.html"  class="nav__link" data-num="01">Home</a></li>
+        <li><a href="about.html" class="nav__link" data-num="02">About Me</a></li>
+        <li><a href="works.html" class="nav__link" data-num="03">Works</a></li>
+        <li><a href="index.html#contact" class="nav__link" data-num="04">Contact</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn btn--filled nav__cta">Let's Talk</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__mobile-menu" id="mobile-menu">
+    <ul class="nav__mobile-links">
+      <li><a href="index.html"  class="nav__mobile-link"><span class="num">01</span>Home</a></li>
+      <li><a href="about.html" class="nav__mobile-link"><span class="num">02</span>About Me</a></li>
+      <li><a href="works.html" class="nav__mobile-link"><span class="num">03</span>Works</a></li>
+      <li><a href="index.html#contact" class="nav__mobile-link"><span class="num">04</span>Contact</a></li>
+    </ul>
+    <div class="nav__mobile-social">
+      <a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section class="project-hero section--dark">
+    <div class="container">
+      <a href="works.html" class="back-link">Back to Works</a>
+      <div class="project-badges">
+        <span class="project-badge">Data Science</span>
+        <span class="project-badge">Machine Learning</span>
+        <span class="project-badge">School Project</span>
+      </div>
+      <h1 class="project-title fade-in">Albania Food Security Prediction</h1>
+      <p class="project-tagline fade-in">A school data science project exploring Albania's food security trends — building ML models to predict undernourishment prevalence and a Flask web app to visualize forecasts interactively.</p>
+      <div class="project-stack-tags fade-in">
+        <span class="project-stack-tag">Python</span>
+        <span class="project-stack-tag">scikit-learn</span>
+        <span class="project-stack-tag">Flask</span>
+        <span class="project-stack-tag">pandas</span>
+        <span class="project-stack-tag">matplotlib</span>
+      </div>
+      <div class="project-links fade-in">
+        <a href="https://github.com/Avitra2002/Albania-s-food-security-prediction" class="btn btn--outline" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <div class="project-overview-grid">
+        <div>
+          <p class="label" style="margin-bottom: var(--space-s);">Context</p>
+          <h2 class="text-xl" style="margin-bottom: var(--space-m);">Can we predict a country's food insecurity before it peaks?</h2>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            For a school module on data-driven sustainability, our group picked food security as our UN SDG focus. We chose Albania as our case study, a country with measurable food insecurity data across economic, environmental, and agricultural dimensions over several decades.
+          </p>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            The goal was to build predictive models that forecast undernourishment prevalence from these indicators, then wrap the results in a web app that makes the analysis accessible and interactive.
+          </p>
+          <p class="role-tag">My Role: Data Scientist + ML Engineer + Web Developer</p>
+          <p style="color: var(--color-neutral-50); font-size: var(--text-r); line-height: 1.7;">
+            I built the full technical pipeline from data wrangling, feature analysis, model training and evaluation, and building the Flask web app.
+          </p>
+        </div>
+        <div class="project-image-block" style="border: 1px solid var(--color-neutral-90);">
+          <img src="albania/home1.png" alt="Albania app homepage">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mid">
+    <div class="container">
+      <p class="label fade-in">What We Built</p>
+      <div class="contributions-list">
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Feature importance analysis</strong> — explored which factors most strongly predict undernourishment. The top drivers turned out to be import ratios, crop production area, and crop yield, outweighing GDP and employment, which was a non-obvious finding worth highlighting.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>ML model comparison</strong> — trained and compared multiple regression models (linear regression, random forest, gradient boosting), evaluated with R², MSE, and k-fold cross-validation to identify the best-performing approach for this dataset.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Flask web app</strong> — built a three-page web interface: a homepage with the problem statement and feature importance chart, a prediction page where you input year and economic/agricultural indicators to get a forecast, and a history page showing trends over time.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Prediction visualisation</strong> — the app outputs the predicted undernourishment percentage, a progress bar benchmarked against the UN's zero per cent goal by 2030, and a chart overlaying the historical data with the predicted point.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <p class="label fade-in">The App</p>
+      <h2 class="text-xl" style="margin-bottom: var(--space-m);">From data to interactive forecast.</h2>
+      <p style="color: var(--color-neutral-50); font-size: var(--text-r); line-height: 1.7; max-width: 720px;">
+        The web app makes the model tangible — input a year and economic conditions, get back a predicted undernourishment rate with context against the UN 2030 goal.
+      </p>
+      <div style="margin-top: var(--space-l);">
+        <div class="project-image-block" style="border: 1px solid var(--color-neutral-90);">
+          <img src="albania/prediction_page.png" alt="Albania app prediction page">
+        </div>
+        <p class="project-image-caption">Prediction page — input year and economic indicators, get forecast with UN 2030 benchmark</p>
+      </div>
+
+      <div class="video-block">
+        <video controls preload="metadata">
+          <source src="albania/DDW 2d vid(ZIQI).mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="project-image-caption" style="margin-top: var(--space-xs);">Project walkthrough — ML methodology and app demo</p>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <p class="label fade-in">Results</p>
+      <div class="metric-cards">
+        <div class="metric-card fade-in"><p class="metric-card__number">3</p><p class="metric-card__label">ML models trained and compared</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">K-fold</p><p class="metric-card__label">Cross-validated model evaluation</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">Multi-factor</p><p class="metric-card__label">Economic + environmental + agricultural</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">Flask</p><p class="metric-card__label">Interactive web forecasting app</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--dark"><div class="container"><div class="project-nav-bar"><a href="project-gobble.html" class="project-nav-link"><span class="project-nav-link__dir">← Previous</span><span class="project-nav-link__title">Gobble Food Review App</span></a><a href="project-hackforcities.html" class="project-nav-link project-nav-link--next"><span class="project-nav-link__dir">Next Project →</span><span class="project-nav-link__title">HackForCities — Smart City</span></a></div></div></section>
+
+  <footer class="footer"><div class="container"><div class="footer__grid"><div class="footer__brand"><a href="index.html" class="footer__logo">AP.</a><p class="footer__tagline">Building at the intersection<br>of AI and software.</p></div><div class="footer__nav-col"><p class="footer__col-title">Navigation</p><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="works.html">Works</a></li><li><a href="index.html#contact">Contact</a></li></ul></div><div class="footer__social-col"><p class="footer__col-title">Elsewhere</p><ul class="footer__links"><li><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div><div class="footer__contact-col"><p class="footer__col-title">Contact</p><div class="footer__contact-links"><a href="mailto:avitra_phon@mymail.sutd.edu.sg">avitra_phon@mymail.sutd.edu.sg</a></div></div></div><div class="footer__bottom"><p class="footer__copy">© 2026 Avitra Phon. All rights reserved.</p><div class="footer__social"><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></div></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
