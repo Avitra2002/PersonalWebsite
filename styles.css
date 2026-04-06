@@ -605,6 +605,32 @@ input, textarea {
   text-transform: uppercase;
 }
 
+/* In-progress pill overlay on card image */
+.project-card__status {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #d97706;
+  background: #fef3c7;
+  padding: 0.2rem 0.55rem;
+  border-radius: 100px;
+}
+.project-card__status::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d97706;
+  animation: pulse-dot 1.5s ease-in-out infinite;
+}
+
 /* Project card accent colors */
 .project-card__img--1 { background: #0f1117; }
 .project-card__img--2 { background: #0d1b2a; }
