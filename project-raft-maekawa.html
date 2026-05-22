@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raft-Maekawa Distributed Task Execution — Avitra Phon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .project-image-block {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--color-neutral-20);
+    }
+    .project-image-block img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .project-image-caption {
+      font-size: var(--text-xs);
+      color: var(--color-neutral-60);
+      text-align: center;
+      margin-top: var(--space-xs);
+      letter-spacing: 0.04em;
+    }
+    .image-placeholder {
+      width: 100%;
+      border-radius: 12px;
+      background: #0a0d1f;
+      border: 1px dashed rgba(255,255,255,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 320px;
+    }
+    .image-placeholder__text {
+      font-size: var(--text-s);
+      color: rgba(255,255,255,0.25);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .project-nav-link {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      text-decoration: none;
+      color: inherit;
+      transition: opacity var(--transition-fast);
+    }
+    .project-nav-link:hover { opacity: 0.7; }
+    .project-nav-link__dir {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-neutral-50);
+    }
+    .project-nav-link--next { text-align: right; }
+    .project-nav-link__title {
+      font-size: var(--text-s);
+      font-weight: 600;
+      color: var(--color-neutral-70);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">AP.</a>
+      <ul class="nav__links">
+        <li><a href="index.html"  class="nav__link" data-num="01">Home</a></li>
+        <li><a href="about.html" class="nav__link" data-num="02">About Me</a></li>
+        <li><a href="works.html" class="nav__link" data-num="03">Works</a></li>
+        <li><a href="index.html#contact" class="nav__link" data-num="04">Contact</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn btn--filled nav__cta">Let's Talk</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav__mobile-menu" id="mobile-menu">
+    <ul class="nav__mobile-links">
+      <li><a href="index.html"  class="nav__mobile-link"><span class="num">01</span>Home</a></li>
+      <li><a href="about.html" class="nav__mobile-link"><span class="num">02</span>About Me</a></li>
+      <li><a href="works.html" class="nav__mobile-link"><span class="num">03</span>Works</a></li>
+      <li><a href="index.html#contact" class="nav__mobile-link"><span class="num">04</span>Contact</a></li>
+    </ul>
+    <div class="nav__mobile-social">
+      <a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section class="project-hero section--dark">
+    <div class="container">
+      <a href="works.html" class="back-link">Back to Works</a>
+      <div class="project-badges">
+        <span class="project-badge">Distributed Systems</span>
+        <span class="project-badge">Go</span>
+        <span class="project-badge">gRPC</span>
+        <span class="project-badge">Docker</span>
+      </div>
+      <h1 class="project-title fade-in">Raft-Maekawa Distributed Task Execution</h1>
+      <p class="project-tagline fade-in">A distributed task execution system built from scratch in Go — combining Raft consensus for cluster state management with Maekawa's mutual exclusion algorithm for decentralised lock arbitration, ensuring exactly one worker executes each task. Includes a real-time React dashboard with live node topology and task lifecycle visualisation via WebSocket.</p>
+      <div class="project-stack-tags fade-in">
+        <span class="project-stack-tag">Go</span>
+        <span class="project-stack-tag">gRPC</span>
+        <span class="project-stack-tag">Protocol Buffers</span>
+        <span class="project-stack-tag">Raft Consensus</span>
+        <span class="project-stack-tag">Maekawa's Algorithm</span>
+        <span class="project-stack-tag">React 19</span>
+        <span class="project-stack-tag">TypeScript</span>
+        <span class="project-stack-tag">WebSocket</span>
+        <span class="project-stack-tag">Docker Compose</span>
+      </div>
+      <div class="project-links fade-in">
+        <a href="https://github.com/ElliotMonde/Raft-Maekawa-Sync" class="btn btn--outline" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <div class="project-overview-grid">
+        <div>
+          <p class="label" style="margin-bottom: var(--space-s);">Why It Matters</p>
+          <h2 class="text-xl" style="margin-bottom: var(--space-m);">Coordinating work across nodes without a central authority is one of the hardest problems in distributed systems.</h2>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            Cloud task schedulers, distributed databases, and compute marketplaces all face the same core problem: how do you ensure exactly one node handles a given job when the network is unreliable and nodes can crash at any time? Most production systems solve this by introducing a centralised coordinator — ZooKeeper, etcd, or a dedicated lock service — which itself becomes a bottleneck and a single point of failure.
+          </p>
+          <p class="text-l" style="color: var(--color-neutral-50); margin-bottom: var(--space-m);">
+            This project implements a fully decentralised alternative from scratch: Raft handles cluster consensus and durable task state, while Maekawa's quorum-based mutual exclusion lets workers negotiate execution rights peer-to-peer — no central lock server required. Building both algorithms natively (rather than wrapping a library) meant reasoning about every correctness edge case: what happens when a leader crashes mid-assignment, when a worker holding a quorum lock goes down, or when membership changes force the quorum grid to rearrange mid-flight.
+          </p>
+          <p class="role-tag">My Role: Distributed Systems Design + Go Implementation + Dashboard</p>
+          <p style="color: var(--color-neutral-50); font-size: var(--text-r); line-height: 1.7;">
+            I implemented both consensus algorithms from scratch in Go, designed the gRPC service definitions, built the failure handling logic, and created the real-time WebSocket dashboard in React.
+          </p>
+        </div>
+        <div>
+          <div class="project-image-block">
+            <img src="peersync/architecture_diagram.png" alt="PeerSync system architecture diagram">
+          </div>
+          <p class="project-image-caption">System architecture — Raft consensus layer, Maekawa worker execution layer, and dashboard</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mid">
+    <div class="container">
+      <p class="label fade-in">What I Built</p>
+      <div class="contributions-list">
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Raft consensus engine</strong> — full Raft implementation in Go: randomised leader election timeouts, log replication with majority commit, and persistent state (term, votes, log) across restarts. Task state is managed as a replicated state machine with an event-sourced lifecycle (PENDING → IN_PROGRESS → COMPLETED/FAILED). The leader monitors worker heartbeats and reclaims timed-out tasks automatically.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Maekawa's mutual exclusion from scratch</strong> — √N × √N grid-based quorum construction, Lamport clock causal ordering for message sequencing, and INQUIRE/YIELD messages for deadlock prevention. Workers communicate peer-to-peer with their quorum members directly — no central lock server. Membership-aware quorum regridding dynamically recomputes quorums when workers join or leave the cluster.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Integrated failure handling</strong> — linearised claim window with a pending-claims guard prevents duplicate execution during leader failover. Stale claim timeout and automatic recovery handles worker crashes mid-execution. Membership change events trigger Maekawa regrid so quorums remain valid after worker churn, ensuring safety is maintained across all failure scenarios.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Real-time WebSocket dashboard</strong> — React 19 + TypeScript frontend showing live Raft node state (leader, follower, candidate) and Maekawa protocol activity using XYFlow for interactive node topology graphs. Task lifecycle ribbon tracks each task through its state transitions. Framer Motion animations make state changes readable in real time. Docker container control from the UI lets you start and stop workers to trigger failure scenarios interactively.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>gRPC service layer and Docker Compose deployment</strong> — all inter-node communication (Raft RPC, Maekawa messages, worker heartbeats) is defined with Protocol Buffers and transported over gRPC. The full cluster — 3 Raft nodes, 3 workers, and the dashboard backend — deploys with a single Docker Compose command, with persistent volumes preserving Raft log state across container restarts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <p class="label fade-in">Live Dashboard</p>
+      <h2 class="text-xl" style="margin-bottom: var(--space-m);">Real-time visibility into both algorithms simultaneously.</h2>
+      <p style="color: var(--color-neutral-70); font-size: var(--text-r); line-height: 1.7; max-width: 720px; margin-bottom: var(--space-l);">
+        The WebSocket dashboard streams node state in real time — you can watch leader elections happen, see Maekawa quorum negotiation messages flow between workers, and track each task as it moves through its lifecycle. Stopping a worker container from the UI triggers automatic recovery and shows the Maekawa regrid in action.
+      </p>
+      <div class="project-image-block">
+        <img src="peersync/dashboard.png" alt="PeerSync real-time dashboard">
+      </div>
+      <p class="project-image-caption">Real-time dashboard — Raft node topology, Maekawa worker state, and task lifecycle ribbon</p>
+      <div class="project-image-block" style="margin-top: var(--space-l);">
+        <img src="peersync/system_flow.png" alt="PeerSync end-to-end task lifecycle flow">
+      </div>
+      <p class="project-image-caption">End-to-end task flow — from client submission through Raft commit to Maekawa execution and completion</p>
+    </div>
+  </section>
+
+  <section class="section section--light">
+    <div class="container">
+      <p class="label fade-in">Technical Depth</p>
+      <h2 class="text-xl" style="margin-bottom: var(--space-m);">The hard parts that make it correct.</h2>
+      <div class="contributions-list" style="margin-top: var(--space-l);">
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Linearised claim window</strong> — a pending-claims guard on the Raft leader ensures that if a leader crashes immediately after assigning a task but before the assignment is replicated, the new leader will not re-assign the same task, preventing double execution. This is the subtlest correctness invariant in the system.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>Membership-aware quorum regridding</strong> — when a worker joins or leaves, the √N × √N quorum grid is recomputed to reflect the new membership. In-flight Maekawa requests are cancelled and restarted under the new quorum, so the system never gets stuck with a quorum that includes a dead node.</p>
+        </div>
+        <div class="contribution-item slide-up">
+          <div class="contribution-item__dot"></div>
+          <p class="contribution-item__text"><strong>~40 test cases per algorithm, race-detector clean</strong> — the test suite covers leader election under partition, log replication under follower crash, Maekawa deadlock scenarios, quorum edge cases at N=1 and N=4, and full integration tests that combine both algorithms under simultaneous failures. All tests pass with Go's race detector enabled.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark">
+    <div class="container">
+      <p class="label fade-in">Results</p>
+      <div class="metric-cards">
+        <div class="metric-card fade-in"><p class="metric-card__number">3</p><p class="metric-card__label">DS concepts built natively — Raft consensus, Maekawa DME, Lamport logical clocks</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">Safety</p><p class="metric-card__label">Mutual exclusion guaranteed — exactly one worker executes each task</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">Dynamic</p><p class="metric-card__label">Quorum regridding on worker churn — correctness survives node failures and restarts</p></div>
+        <div class="metric-card fade-in"><p class="metric-card__number">20+</p><p class="metric-card__label">Critical tests — fault tolerance, deadlock, fairness, membership change, end-to-end</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--dark"><div class="container"><div class="project-nav-bar"><a href="project-crack-anomaly.html" class="project-nav-link"><span class="project-nav-link__dir">← Previous</span><span class="project-nav-link__title">Pavement Crack Anomaly Detection</span></a><a href="works.html" class="project-nav-link project-nav-link--next"><span class="project-nav-link__dir">All Projects →</span><span class="project-nav-link__title">Back to Works</span></a></div></div></section>
+
+  <footer class="footer"><div class="container"><div class="footer__grid"><div class="footer__brand"><a href="index.html" class="footer__logo">AP.</a><p class="footer__tagline">Building at the intersection<br>of AI and software.</p></div><div class="footer__nav-col"><p class="footer__col-title">Navigation</p><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="works.html">Works</a></li><li><a href="index.html#contact">Contact</a></li></ul></div><div class="footer__social-col"><p class="footer__col-title">Elsewhere</p><ul class="footer__links"><li><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div><div class="footer__contact-col"><p class="footer__col-title">Contact</p><div class="footer__contact-links"><a href="mailto:avitra_phon@mymail.sutd.edu.sg">avitra_phon@mymail.sutd.edu.sg</a></div></div></div><div class="footer__bottom"><p class="footer__copy">© 2026 Avitra Phon. All rights reserved.</p><div class="footer__social"><a href="https://github.com/Avitra2002" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/avitraphon/" target="_blank" rel="noopener">LinkedIn</a></div></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
